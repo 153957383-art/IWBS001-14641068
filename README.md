@@ -1,6 +1,9 @@
 # IWBS001-14641068
-IWBS001 AT2 Website Project
-Name: Xinzeng Han
-Student ID: 14641068
-Client: Client 
-Class: Week7 Tutorial A
+## IWBS001 AT2 Website Project
+** Name: ** Xinzeng Han
+** Class:** 11:30-1pm, Monday
+**client:** not sure yet
+
+
+
+
